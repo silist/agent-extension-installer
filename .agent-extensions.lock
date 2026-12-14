@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "extensionsRepo": {
+    "url": "git@x",
+    "commit": "bdd5e5b3f8a6047dafbc42aabf9e861dbaf9e453",
+    "fetchedAt": "2026-06-01T06:24:51.924Z"
+  },
+  "agents": {}
+}
